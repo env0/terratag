@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.8.4](https://github.com/env0/terratag/compare/v0.8.3...v0.8.4) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** Update go module directive to v1.27.5 ([#267](https://github.com/env0/terratag/issues/267)) ([6b18940](https://github.com/env0/terratag/commit/6b18940495097a288b95c02fa218244c2f15c515))
+* **deps:** Update Go modules non-major ([#268](https://github.com/env0/terratag/issues/268)) ([53ebd34](https://github.com/env0/terratag/commit/53ebd34e82c8ef28a0ddd43a5ef19fc37009bc9f))
+* **deps:** Update Go modules non-major ([#272](https://github.com/env0/terratag/issues/272)) ([929b382](https://github.com/env0/terratag/commit/929b382a0c36c31625a686dedab73e06fdc28249))
+* **deps:** Update module golang.org/x/net to v0.64.0 [SECURITY] ([#270](https://github.com/env0/terratag/issues/270)) ([2bea8ca](https://github.com/env0/terratag/commit/2bea8ca8faa3197c59da0e58fc98c3ad4640a4c4))
+
 ## [0.8.3](https://github.com/env0/terratag/compare/v0.8.2...v0.8.3) (2026-10-29)
 
 
