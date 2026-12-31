@@ -3,12 +3,12 @@ module github.com/env0/terratag
 go 1.27.5
 
 require (
-	github.com/bmatcuk/doublestar/v4 v4.10.7
+	github.com/bmatcuk/doublestar/v4 v4.10.9
 	github.com/hashicorp/go-hclog v1.6.3
 	github.com/hashicorp/go-version v1.9.0
 	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/hashicorp/logutils v1.0.0
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.6
 	github.com/otiai10/copy v1.14.1
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
